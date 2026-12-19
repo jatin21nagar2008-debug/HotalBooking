@@ -18,7 +18,7 @@ Date: ${date}
 Room: ${room}`;
 
     window.open(
-        "https://wa.me/919876543210?text=" + encodeURIComponent(message),
+        "https://wa.me/917489809824?text=" + encodeURIComponent(message),
         "_blank"
     );
 
