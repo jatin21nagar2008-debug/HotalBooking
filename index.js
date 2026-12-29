@@ -23,3 +23,30 @@ Room: ${room}`;
     );
 
 });
+
+const roomCards = document.querySelectorAll(".room-card");
+
+roomCards.forEach(function(card) {
+    function toggleCard() {
+        roomCards.forEach(function(otherCard) {
+            if (otherCard !== card) {
+                otherCard.classList.remove("is-active");
+            }
+        });
+
+        card.classList.toggle("is-active");
+    }
+
+    card.addEventListener("click", function(e) {
+        if (!e.target.closest("a")) {
+            toggleCard();
+        }
+    });
+
+    card.addEventListener("keydown", function(e) {
+        if (e.key === "Enter" || e.key === " ") {
+            e.preventDefault();
+            toggleCard();
+        }
+    });
+});

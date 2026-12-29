@@ -202,11 +202,15 @@ nav a:hover {
     overflow: hidden;
     box-shadow: 0 5px 20px rgba(0,0,0,.06);
     transition: .3s;
+    cursor: pointer;
 }
 
-.room-card:hover {
+.room-card:hover,
+.room-card.is-active,
+.room-card:focus-visible {
     transform: translateY(-8px);
     box-shadow: 0 12px 30px rgba(0,0,0,.12);
+    outline: none;
 }
 
 .room-card img {
